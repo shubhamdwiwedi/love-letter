@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-hearts"></div>
+
+  <main class="container">
+
+    <section class="screen active" id="screen1">
+      <div class="heart" id="heart">❤️</div>
+      <h1>Do you love me?</h1>
+
+      <div class="btn-box">
+        <button id="loveYes" class="btn yes">Yes, I love you ❤️</button>
+        <button id="loveNo" class="btn no runaway">No, I don’t love you 😝</button>
+      </div>
+    </section>
+
+    <section class="screen" id="screen2">
+      <div class="opened-heart">💖</div>
+      <h1>Do you want to marry me?</h1>
+
+      <div class="btn-box">
+        <button id="marryYes" class="btn yes">Yes, forever ❤️</button>
+        <button id="marryNo" class="btn no runaway">No 😭</button>
+      </div>
+    </section>
+
+    <section class="screen letter-screen" id="screen3">
+      <div class="letter-card">
+        <h2>A letter to my kesu 💌</h2>
+        <p id="letterText"></p>
+
+        <div class="gallery" id="gallery"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
